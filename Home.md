@@ -1,4 +1,4 @@
 # Welcome to the haggle wiki!
 
-## [Functional Requirements] ()
+## [Functional Requirements]()
 ## [Use-Case Diagram]()
